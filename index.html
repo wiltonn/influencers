@@ -1,0 +1,9 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Creator Index · Global rankings</title>
+<link rel=stylesheet href=style.css>
+<header><nav><strong><i></i>Creator Index</strong><button onclick="methods()">Methodology</button><button class=primary onclick="compare()">▥ &nbsp; Compare <span id=num>0</span></button></nav></header>
+<main><section><canvas></canvas><small>WORLDWIDE &nbsp; / &nbsp; 2026 EDITION</small><h1>Top 50 influencers</h1><p>Explore audience size and model monthly revenue across six platforms.</p></section>
+<div id=tabs></div>
+<div id=controls><label class=search><svg width=18 height=18 fill=none stroke=currentColor stroke-width=1.7><circle cx=7 cy=7 r=5.5 /><path d="M11 11l5 5"/></svg><input id=q placeholder="Search all platforms" aria-label="Search all platforms" type=search></label><select id=kind aria-label="Account type"><option value="">All accounts</option><option value=p>People & groups</option><option value=b>Brands & organizations</option></select><button onclick="model()" id=model>☷ &nbsp; Revenue model</button><button onclick="downloadCSV()" title="Export results as CSV" aria-label="Download CSV"><svg width=18 height=18 fill=none stroke=currentColor stroke-width=1.6><path d="M9 1v11m-5-5 5 5 5-5M2 12v4h14v-4"/></svg></button></div>
+<article><div id=rows></div></article><footer id=foot></footer></main>
+<dialog><button class=close onclick="this.parentNode.close()" aria-label=Close>×</button><div id=body></div></dialog>
+<script src=data.js></script><script src=app.js></script></html>
